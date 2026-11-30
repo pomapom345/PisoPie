@@ -1,4 +1,4 @@
-# RB Hub — Your Gateway to Retro Gaming
+# PisoPie — Your Gateway to Retro Gaming
 
 A static, offline-first catalogue and Raspberry Pi setup hub for a real retro-gaming
 collection. Every game on the site comes from the inventory PDF; nothing is invented,
@@ -46,6 +46,10 @@ Library state is shareable: `#/library?platform=snes&genre=RPG&decade=1990&sort=
 
 Keyboard: `/` jumps to the library search box, `Esc` closes the mobile menu,
 and the arrow button in the corner returns to the top of the page.
+
+In-game exit: to get out of a running game and back to the menu, press the
+front-left button, the front-right button and the Start button at the same time.
+The Pi guide repeats this under "Getting back out of a game".
 
 ---
 
@@ -194,7 +198,7 @@ sprite, a wrapped title and a small "generated cover art" label. The generator l
 
 ## Legal
 
-RB Hub is a **catalogue and setup guide**. It does not host, mirror, embed, stream or link
+PisoPie is a **catalogue and setup guide**. It does not host, mirror, embed, stream or link
 to ROM files, and it has no download buttons.
 
 The "Where to get this game" panel points only to lawful routes: buying the original
@@ -213,6 +217,9 @@ non-commercial fan project.
 * Mobile navigation with a burger menu, visible focus states, skip link, `aria-pressed`
   on filter tabs, `aria-expanded` on toggles, and labelled controls.
 * Layout is fluid from 320 px up to ultrawide; no horizontal overflow at tested widths.
+* On phones (≤560 px) body copy is 16 px, hero and page headings scale with the viewport,
+  game cards switch to a two-column grid, and the wide comparison/variant tables become
+  labelled stacked rows instead of horizontal scrollers.
 * Neon/CRT effects are decorative and driven by CSS, with `prefers-reduced-motion`
   respected for animation-heavy pieces.
 * The game library renders 24 cards at a time and filters the in-memory dataset, so

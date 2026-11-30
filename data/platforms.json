@@ -29,7 +29,7 @@
     "folder": "nes",
     "tagline": "The 8-bit foundation of console gaming",
     "description": "Nintendo's 8-bit home console, home to platformers, RPGs and a huge library of licensed and unlicensed cartridges.",
-    "longDescription": "The NES group is made up of .nes ROM images named after their cartridges. The filenames mix styles — some use No-Intro conventions, others use underscores or short abbreviations — so RB Hub normalises them for display while keeping the original filename intact. The library includes emulator files such as BioNES.exe and Nesticle.pal in the same folder; those are excluded from the Game Library.",
+    "longDescription": "The NES group is made up of .nes ROM images named after their cartridges. The filenames mix styles — some use No-Intro conventions, others use underscores or short abbreviations — so PisoPie normalises them for display while keeping the original filename intact. The library includes emulator files such as BioNES.exe and Nesticle.pal in the same folder; those are excluded from the Game Library.",
     "hardware": "Ricoh 2A03 (6502-derived) CPU with the NES PPU",
     "emulator": "Nestopia or FCEUmm (RetroArch); Mesen2 for accuracy",
     "compatibility": "FULLY COMPATIBLE",
